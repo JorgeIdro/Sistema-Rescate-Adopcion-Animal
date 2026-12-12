@@ -3,38 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard - Sistema de Rescate Animal</title>
+    <title>UI Kit - Sistema de Rescate y Adopción Animal</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <img src="assets/img/logo.svg" alt="Logo Refugio de Esperanza Animal" width="100">
-        <h1>Refugio de Esperanza Animal</h1>
-        <p>Sistema de Control de Rescate y Adopción</p>
-    </header>
+    <div class="container">
+        <!-- Encabezado institucional -->
+        <header class="ui-header">
+            <img src="assets/img/logo.svg" alt="Logo Refugio de Esperanza Animal" width="72">
+            <div>
+                <h1>Design System &amp; Librería de Componentes UI</h1>
+                <p>Sistema de Control de Rescate y Adopción Animal — CSS3 Puro</p>
+            </div>
+        </header>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio (Dashboard)</a></li>
-            <li><a href="reportar.html">Reportar un Rescate</a></li>
-            <li><a href="rescates.html">Listado de Rescates</a></li>
-        </ul>
-    </nav>
+        <main>
+            <!-- 1. Botones -->
+            <section class="ui-section" aria-labelledby="sec-botones">
+                <h2 id="sec-botones" class="ui-section-title">1. Botones de Acción</h2>
+                <div class="component-row">
+                    <button type="button" class="btn btn-primary">Registrar Rescate (Primario)</button>
+                    <button type="button" class="btn btn-secondary">Ver Expediente (Secundario)</button>
+                    <button type="button" class="btn btn-danger">Cancelar Caso (Peligro)</button>
+                </div>
+            </section>
 
-    <main>
-        <section>
-            <h2>Bienvenido al Dashboard Principal</h2>
-            <p>Desde aquí puedes gestionar todos los ingresos y adopciones de nuestros animales.</p>
-            
-            <article>
-                <h3>Resumen del Refugio</h3>
-                <p>Actualmente albergamos a decenas de animales que necesitan tu ayuda. Utiliza el menú de navegación para registrar nuevos rescates o visualizar los casos activos.</p>
-            </article>
-        </section>
-    </main>
+            <!-- 2. Alertas / Badges -->
+            <section class="ui-section" aria-labelledby="sec-badges">
+                <h2 id="sec-badges" class="ui-section-title">2. Etiquetas de Estado y Urgencia (Badges)</h2>
+                <div class="component-row">
+                    <span class="badge badge-alta">Urgencia Alta — Atención Inmediata</span>
+                    <span class="badge badge-media">Urgencia Media — En Observación</span>
+                    <span class="badge badge-baja">Urgencia Baja — Listo para Adopción</span>
+                </div>
+            </section>
 
-    <footer>
-        <p>&copy; 2026 Sistema de Rescate Animal. Todos los derechos reservados.</p>
-        <p>Contacto: info@refugioanimal.org</p>
-    </footer>
+            <!-- 3. Controles de formulario -->
+            <section class="ui-section" aria-labelledby="sec-formularios">
+                <h2 id="sec-formularios" class="ui-section-title">3. Controles de Formulario</h2>
+                <form class="form-grid" action="#" method="post">
+                    <div class="form-group">
+                        <label for="demo-nombre" class="form-label">Nombre provisional o título del caso</label>
+                        <input type="text" id="demo-nombre" class="form-control" placeholder="Ej. Cachorro rescatado en Av. Principal">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="demo-especie" class="form-label">Categoría de especie</label>
+                        <select id="demo-especie" class="form-control">
+                            <option value="">-- Seleccione una categoría --</option>
+                            <option value="perros">Perros</option>
+                            <option value="gatos">Gatos</option>
+                            <option value="fauna">Fauna Silvestre</option>
+                        </select>
+                    </div>
+                </form>
+            </section>
+
+            <!-- 4. Tarjetas -->
+            <section class="ui-section" aria-labelledby="sec-cards">
+                <h2 id="sec-cards" class="ui-section-title">4. Tarjetas de Expedientes (Cards)</h2>
+                <div class="cards-grid">
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Caso #001 — Toby</h3>
+                            <span class="badge badge-alta">Urgencia Alta</span>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Especie:</strong> Perro (Mestizo)</p>
+                            <p><strong>Diagnóstico:</strong> Fractura en pata delantera derecha; requiere cirugía veterinaria.</p>
+                        </div>
+                        <div class="card-footer">
+                            <button type="button" class="btn btn-secondary">Detalles</button>
+                            <button type="button" class="btn btn-primary">Asignar</button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Caso #002 — Luna</h3>
+                            <span class="badge badge-baja">Adopción</span>
+                        </div>
+                        <div class="card-body">
+                            <p><strong>Especie:</strong> Gato doméstico</p>
+                            <p><strong>Diagnóstico:</strong> Esquema de vacunación completo y esterilizada. Lista para hogar.</p>
+                        </div>
+                        <div class="card-footer">
+                            <button type="button" class="btn btn-primary">Aprobar Adopción</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
 </body>
 </html>
